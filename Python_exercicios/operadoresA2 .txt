@@ -1,0 +1,4 @@
+num1=int input(print('Digite um número: '))
+num2=int input(print('Digite outro número: '))
+resultado=num1+num2
+print(resultado)
